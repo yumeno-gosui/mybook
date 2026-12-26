@@ -118,7 +118,7 @@
                   <tr>
                     <th align="center"></th>
                     <th align="left">現実での出来事</th>
-                    <th align="left"></th>
+                    <th align="left">プロンプト決定に影響を与える<strong>"引力"</strong></th>
                   </tr>
                 </thead>
                 <tbody>
@@ -156,7 +156,8 @@
               </table>
               <ul>
                 <li><strong>“分”</strong>の一の位の数字を修正する効果が複数該当する場合、その効果を1つだけ選んで適用させる</li>
-                <li><strong>“分”</strong>の一の位の数字を修正した際、十の位が増えることになっても新しい一の位を参照する数字として利用する</li>
+                <li><strong>“分”</strong>の一の位の数字を修正した際、二桁になっても新しい一の位を参照する数字として利用する</li>
+                <li><strong>“分”</strong>の一の位の数字を修正した際、0を-1する場合は9として扱う。同様に0を-2する場合は8として扱う</li>
               </ul>
               <p><strong>"ランニング回数"</strong>、<strong>“分”</strong>と<strong>“秒”</strong>と<strong>"違和感"</strong>をメモした場所に、"引力"の内容か修正した値をメモします。</p>
             </section>
@@ -374,8 +375,8 @@
                 </tbody>
               </table>
             </section>
-            <section class="level5" aria-labelledby="222-もし暗記した内容を忘れてしまったら">
-              <h5 id="222-もし暗記した内容を忘れてしまったら">2.2.2 もし、暗記した内容を忘れてしまったら</h5>
+            <section class="level5" aria-labelledby="223-もし暗記した内容を忘れてしまったら">
+              <h5 id="223-もし暗記した内容を忘れてしまったら">2.2.3 もし、暗記した内容を忘れてしまったら</h5>
               <p>
                 『1.1.1.2 指定された時間の記憶』で暗記したはずの<strong>“分”</strong>と<strong>“秒”</strong>を思い出せなくても、あなたの<strong>"違和感"</strong>として見立てられます。
                 以下の内容から、任意に1つ選びます。
@@ -385,8 +386,8 @@
                 <li>不在：その時間だけ記憶が抜けている</li>
                 <li>重複：同じ場面を2回走った気がする</li>
               </ul>
-              <section class="level6" aria-labelledby="2221-違和感を抱えて日記を書く場合">
-                <h6 id="2221-違和感を抱えて日記を書く場合">2.2.2.1 "違和感"を抱えて日記を書く場合</h6>
+              <section class="level6" aria-labelledby="2231-違和感を抱えて日記を書く場合">
+                <h6 id="2231-違和感を抱えて日記を書く場合">2.2.3.1 "違和感"を抱えて日記を書く場合</h6>
                 <p>
                   次の『3.日記フェーズ』では、『2.編集フェーズ』で生成されるプロンプトよりも優先して<strong>「自分が何かを見落とした可能性」</strong>を念頭に置いて日記を書きます。
                   <strong>「思い出せないこと自体が、いちばん気になっている。」</strong>というニュアンスの文章で締めくくるようにしましょう。
@@ -535,11 +536,11 @@
                 <td align="center">4以上</td>
               </tr>
               <tr>
-                <td align="center">55〜66</td>
+                <td align="center">56〜66</td>
                 <td align="center">5以上</td>
               </tr>
               <tr>
-                <td align="center">66〜</td>
+                <td align="center">67〜</td>
                 <td align="center">6以上</td>
               </tr>
             </tbody>
@@ -552,8 +553,8 @@
             また、<strong>「次に走るときも、たぶん同じ道を選ぶと思う」</strong> ことにも言及しておくようにします。
           </p>
         </section>
-        <section class="level3" aria-labelledby="431-帰還判定に失敗した場合">
-          <h3 id="431-帰還判定に失敗した場合">4.3.1 帰還判定に失敗した場合</h3>
+        <section class="level3" aria-labelledby="432-帰還判定に失敗した場合">
+          <h3 id="432-帰還判定に失敗した場合">4.3.2 帰還判定に失敗した場合</h3>
           <p>
             日記は『走った際の肉体的感覚の記憶』の記述を多めに、<strong>『思い出したくない部分の核心』</strong>によって影の一部が変形してしまった可能性に対する恐怖を書きます。
             また、<strong>「きっと、以前からずっと見られていた」</strong> ことにも言及しておくようにします。
